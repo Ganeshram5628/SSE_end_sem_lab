@@ -1,0 +1,15 @@
+User Stories:
+
+As a new user, I want to create an account so that I can log in and take quizzes.
+
+As a registered user, I want to log in securely so that I can access the quiz dashboard.
+
+Sprint Plan:
+
+Sprint Goal: Implement core user authentication.
+
+Task 1: Set up the Flask project structure and database models.
+
+Task 2: Build the user registration page and backend logic with password hashing.
+
+Task 3: Build the login page and session management logic.
