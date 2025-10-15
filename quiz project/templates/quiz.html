@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2>Quiz Time!</h2>
+  <form method="POST" action="{{ url_for('submit') }}">
+    {% for q in questions %}
+      <div class="card my-3">
+        <div class="card-body">
+          <h5 class="card-title">{{ q.id }}. {{ q.question }}</h5>
+          {% for option in q.options %}
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="question_{{ q.id }}" id="option_{{ q.id }}_{{ loop.index }}" value="{{ option }}" required>
+              <label class="form-check-label" for="option_{{ q.id }}_{{ loop.index }}">
+                {{ option }}
+              </label>
+            </div>
+          {% endfor %}
+        </div>
+      </div>
+    {% endfor %}
+    <button type="submit" class="btn btn-primary">Submit Answers</button>
+  </form>
+{% endblock %}
