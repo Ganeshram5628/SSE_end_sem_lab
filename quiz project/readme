@@ -1,1 +1,14 @@
-hi
+quiz project/
+├── app.py              # Your main Flask application code
+├── Dockerfile          # Instructions to build the Docker container
+├── requirements.txt    # List of Python dependencies for the project
+├── deployment.yaml     # Kubernetes deployment configuration
+├── service.yaml        # Kubernetes service configuration
+├── quiz.db             # The SQLite database file (created automatically by app.py)
+└── templates/          # Folder for all your HTML files
+    ├── base.html       # A base template for consistent layout
+    ├── register.html   # The user registration page
+    ├── login.html      # The user login page
+    ├── dashboard.html  # The main page after logging in
+    ├── quiz.html       # The page where the user takes the quiz
+    └── score.html      # The page to display the final score
